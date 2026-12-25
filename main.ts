@@ -1,6 +1,7 @@
 /**
  * The Farline Signal hand-in: copy the static game and available screenshots,
  * then write a deterministic dossier within the submission caps.
+ * Dossier bytes are written as returned so the gate can compare them byte for byte.
  */
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
